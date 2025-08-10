@@ -1,0 +1,30 @@
+[project]
+name = "language_proficiency_classification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pip",
+    "jupyterlab",
+    "scikit-learn",
+    "seaborn",
+    "matplotlib",
+    "pandas",
+    "numpy",
+    "python-dotenv",
+    "tqdm",
+    "scikit-optimize",
+    "torch>=2.7",
+    "torchvision>=0.15.0",
+    "evaluate",
+    "datasets",
+    "transformers[torch]",
+    "openpyxl",
+    "scipy",
+    "spacy",
+    "scikit-learn",
+    "ipywidgets",
+    "pyspellchecker",
+    "wordfreq",
+]
